@@ -4,12 +4,12 @@ Yohan
 저쩌고
 `hello world`
 
-```
+```c++
 #include <iostream>
 
 int main() {
-printf("hello world");
-return 0;
+  printf("hello world");
+  return 0;
 }
 
 asdgasdg
