@@ -5,7 +5,12 @@ Yohan
 `hello world`
 
 ```
-asdgasdg
+#include <iostream>
+
+int main() {
+printf("hello world");
+return 0;
+}
 
 asdgasdg
 
