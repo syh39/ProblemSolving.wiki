@@ -1,4 +1,4 @@
-#### 없는숫자더하기
+## 없는숫자더하기
 
 ##### 출처: (https://programmers.co.kr/learn/courses/30/lessons/86051)
 ##### 난이도 : Level 1
