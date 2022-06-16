@@ -1,9 +1,9 @@
 ## 없는숫자더하기
 
-### 출처: (https://programmers.co.kr/learn/courses/30/lessons/86051)
-- 난이도 : Level 1
-- 유형 : 기본
-- 풀이 방법:
+#### 출처: (https://programmers.co.kr/learn/courses/30/lessons/86051)
+#### 난이도 : Level 1
+#### 유형 : 기본
+#### 풀이 방법:
 ```python
 def solution(numbers):
     answer = 0
