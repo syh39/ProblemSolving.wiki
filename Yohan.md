@@ -1,43 +1,21 @@
-Yohan
-내용이
-어쩌고
-저쩌고
-`hello world`
+# 없는숫자더하기
 
-```c++
-#include <iostream>
-
-int main() {
-  printf("hello world");
-  return 0;
-}
-
-asdgasdg
-
-
-asdg
-
-
+* 출처: [없는숫자더하기](https://programmers.co.kr/learn/courses/30/lessons/86051)
+* 난이도 : Level 1
+* 유형 : 기본
+* 풀이 방법:
+```python
+def solution(numbers):
+    answer = 0
+    index = 0
+    numbers.sort()
+    tempList = [0 for i in range(10)]
+    for i in numbers :
+        tempList[i] = 1
+    for i in tempList:
+        if i == 0 :
+            answer += index
+        index += 1
+    return answer
 ```
-~~~
-ㅁㄴㅇㅎㅁㄴㅇㅎ
 
-`int codeTest = 0;`
-
-```
-int codeTest = 1;
-int codeTest2 = 3;
-```
-~~~
-
-asdgasdg
-
-결론은 이렇다
-### 결론
-## 결론
-# 결론
-
-1. 결론
-2. 결론2
-1. * 
-***
