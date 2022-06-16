@@ -4,7 +4,7 @@
 - 난이도 : Level 1
 - 유형 : 기본
 - 풀이 방법:
-   ```python
+```python
 def solution(numbers):
     answer = 0
     index = 0
@@ -17,12 +17,12 @@ def solution(numbers):
             answer += index
         index += 1
     return answer
-   ```
+```
 - 다른 사람의 풀이 방법:
-   ```python
+```python
 def solution(numbers):
     return 45 - sum(numbers)
-   ```
+```
 
 ㅋ
 
