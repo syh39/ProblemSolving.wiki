@@ -1,5 +1,5 @@
 ### Yohan
-* [6월 3주차](https://github.com/syh39/ProblemSolving/wiki/6%EC%9B%94-4%EC%A3%BC%EC%B0%A8)
+
 
 ### Sunil
 * [6월 2주차](https://github.com/syh39/ProblemSolving/wiki/6%EC%9B%94-2%EC%A3%BC%EC%B0%A8)
