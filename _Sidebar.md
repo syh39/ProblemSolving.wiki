@@ -3,6 +3,7 @@
 * [6월 4주차](https://github.com/syh39/ProblemSolving/wiki/6_4)
 * [6월 5주차](https://github.com/syh39/ProblemSolving/wiki/6_5)
 * [7월 3주차](https://github.com/syh39/ProblemSolving/wiki/7_3)
+* [8월 3주차](https://github.com/syh39/ProblemSolving/wiki/8_3)
 
 ### Sunil
 * [6월](https://github.com/syh39/ProblemSolving/wiki/6%EC%9B%94)
